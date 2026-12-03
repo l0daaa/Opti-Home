@@ -47,14 +47,17 @@ Full figures, charts and screenshots are in the presentation.
 
 ## Team
 
+| Member | Role |
+| --- | --- |
+| Khaled Youssef | Team lead; video filming; scripts and captions |
+| Mira Mageed | Video editing and post design |
+| Heba Abdeaziz | Local ads and messaging ads for winter products |
+| Ahmed Beltagy | Bridal campaign advertising |
+| Tasabeh Elbana | Lead and sales follow-up; content ideas |
+| Asmaa Mohammed | Lead and sales follow-up; content ideas |
+
 Add team member names and roles here.
-
-## Notes
-
-- Figures are before tax.
-- Ads Manager screenshots cover a different date window (24 Oct to 22 Nov) and are not mixed with the report figures.
-- No audience survey was conducted.
 
 ## License
 
-This project was made for educational purposes. Brand names, logos and product images belong to Happy Home. Add a license here if you want to allow reuse.
+This project was made for educational purposes(DEPI). Brand names, logos and product images belong to Happy Home. Add a license here if you want to allow reuse.
