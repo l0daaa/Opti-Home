@@ -44,6 +44,9 @@ Full figures, charts and screenshots are in the presentation.
 - Integrated digital marketing report
 - Marketing plan
 - Creative assets (posts, reels, logo)
+  
+## Videos and designs
+https://www.canva.com/design/DAHctEJSaQg/8qOMTzCTnfOFmiJCpnYrfA/edit
 
 ## Team
 
