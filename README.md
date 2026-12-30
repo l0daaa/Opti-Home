@@ -3,6 +3,9 @@
 Graduation project for the **Digital Marketing Specialist** track (Rowad Misr / DEPI).
 Opti Home is a real marketing campaign run for **Happy Home**, an electrical and home-appliances showroom in Kafr El Sheikh, Egypt.
 
+## Drive video
+https://drive.google.com/drive/folders/1IphKKTuXhZ7GeifevCVXKWl6WV3C6XJU?usp=sharing
+
 ## Overview
 
 Happy Home sells home appliances (heaters, fridges, freezers, stoves, air fryers, steam irons) through two showroom branches. Its main audience is on Facebook. The project plans, runs and measures a Facebook-only marketing effort to bring more page messages and showroom visits.
